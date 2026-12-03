@@ -7,7 +7,3 @@
 <div align="center">
   <img src="assets/neofetch2.svg" alt="qwekva" width="100%" />
 </div>
-
-
-<br/>
-
